@@ -4,7 +4,7 @@
 const TEAM = [
   { name: "Adu Gyamfi Bossman", role: "Role to be added", linkedin: "https://www.linkedin.com/in/bossman-adugyamfi-558652447", photo: "" },
   { name: "Okafor George", role: "Campaign Contact", linkedin: "", photo: "images/team/okafor-george.webp" },
-  { name: "Yirchiir Joseph", role: "Role to be added", linkedin: "https://www.linkedin.com/in/joseph-yirchiir-791577359", photo: "" },
+  { name: "Yirchiir Joseph", role: "Role to be added", linkedin: "https://www.linkedin.com/in/joseph-yirchiir-791577359", photo: "images/team/yirchiir-joseph.jpg" },
 ];
 
 (function () {
