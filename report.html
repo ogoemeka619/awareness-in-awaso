@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report a Scam — Awareness in Awaso</title>
+  <meta name="description" content="What to do if you've been scammed, and who to contact in Ghana.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow" style="color:var(--gold)">Get help</span>
+        <h1>Been scammed? Act fast.</h1>
+        <p>The sooner you report, the better the chance of stopping the money or protecting your account.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split" style="align-items:start">
+        <div class="reveal">
+          <span class="eyebrow">Step by step</span>
+          <h2>What to do right now</h2>
+          <ol class="steps">
+            <li><strong>Stop all contact.</strong> Don't reply, send more money or share any more codes.</li>
+            <li><strong>Call your network or bank immediately.</strong> Ask them to block the transaction or your wallet/card.</li>
+            <li><strong>Change your passwords and PINs,</strong> starting with MoMo, email and WhatsApp.</li>
+            <li><strong>Keep the evidence.</strong> Screenshot messages, numbers, transaction IDs and dates.</li>
+            <li><strong>Report it</strong> to the Cyber Security Authority or the police (contacts on the right).</li>
+            <li><strong>Warn others.</strong> Tell family and friends so they don't fall for the same trick.</li>
+          </ol>
+        </div>
+
+        <div class="reveal">
+          <div class="alert-box" style="margin-bottom:24px">
+            <h3>Report cybercrime in Ghana</h3>
+            <ul class="contact-list">
+              <li><div><strong>Cyber Security Authority (CSA)</strong><a href="tel:292">Call <b>292</b></a> or <a href="sms:292">text <b>292</b></a></div></li>
+              <li><div><strong>CSA WhatsApp</strong><a href="https://wa.me/233501603111" target="_blank" rel="noopener"><b>0501 603 111</b></a></div></li>
+              <li><div><strong>CSA email</strong><a href="mailto:report@csa.gov.gh">report@csa.gov.gh</a></div></li>
+              <li><div><strong>Ghana Police emergency</strong><a href="tel:191"><b>191</b></a> (or visit the nearest police station)</div></li>
+            </ul>
+            <p class="form-note" style="margin:12px 0 0">Always confirm numbers on official websites such as <a href="https://csa.gov.gh" target="_blank" rel="noopener">csa.gov.gh</a>.</p>
+          </div>
+
+          <div class="card" id="contact">
+            <h3>Ask our team a question</h3>
+            <p style="margin-bottom:18px">Not sure if a message is a scam? Send it to us. This opens your email app.</p>
+            <form id="ask-form">
+              <div class="field"><label for="name">Your name</label><input id="name" name="name" required></div>
+              <div class="field">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                  <option>Is this a scam?</option>
+                  <option>Mobile Money</option>
+                  <option>Hacked account</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4" required></textarea></div>
+              <p class="form-note">Never include your PIN, passwords or one-time codes.</p>
+              <button class="btn btn-primary" type="submit">Send message</button>
+              <div class="form-success">Your email app should open with the message ready to send.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
