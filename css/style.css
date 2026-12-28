@@ -332,3 +332,8 @@ form input:focus, form textarea:focus, form select:focus { outline: none; border
   .quiz-card { padding: 24px; }
   .cta { padding: 32px; }
 }
+
+/* ---------- Event photos and video ---------- */
+.photo { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
+.gallery img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; border-radius: var(--radius); }
+.highlight-video { display: block; width: min(420px, 100%); height: auto; margin: 0 auto; border-radius: var(--radius); background: var(--navy); }
