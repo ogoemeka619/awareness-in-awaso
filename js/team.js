@@ -2,7 +2,7 @@
    photo: put the file in images/team/ and write e.g. "images/team/ama.jpg" (leave "" for initials).
    lead: true highlights the group leader. */
 const TEAM = [
-  { name: "Adugyamfi Bossman", role: "Role to be added", linkedin: "https://www.linkedin.com/in/bossman-adugyamfi-558652447", photo: "" },
+  { name: "Adu Gyamfi Bossman", role: "Role to be added", linkedin: "https://www.linkedin.com/in/bossman-adugyamfi-558652447", photo: "" },
   { name: "Okafor George", role: "Campaign Contact", linkedin: "", photo: "" },
   { name: "Member Name", role: "Role to be added", linkedin: "", photo: "" },
 ];
