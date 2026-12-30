@@ -341,3 +341,4 @@ form input:focus, form textarea:focus, form select:focus { outline: none; border
 .talk-grid figure { margin: 0; min-width: 0; }
 .talk-grid video { display: block; width: 100%; height: auto; aspect-ratio: 11/6; border-radius: var(--radius); background: var(--navy); }
 .talk-grid figcaption { font-size: .9rem; color: var(--muted); margin-top: 10px; }
+.interactions img { aspect-ratio: 11/6; }
