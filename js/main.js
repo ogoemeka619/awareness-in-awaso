@@ -51,7 +51,6 @@ function buildFooter() {
         <p>Helping families, traders, students and elders in our communities spot scams,
         protect their phones and Mobile Money, and stay safe online.</p>
         <p>A project by students of the University of Mines and Technology, Tarkwa.</p>
-        <p>Contact: Okafor George</p>
       </div>
       <div>
         <h4>Explore</h4>
