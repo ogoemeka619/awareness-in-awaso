@@ -337,3 +337,7 @@ form input:focus, form textarea:focus, form select:focus { outline: none; border
 .photo { width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
 .gallery img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; border-radius: var(--radius); }
 .highlight-video { display: block; width: min(420px, 100%); height: auto; margin: 0 auto; border-radius: var(--radius); background: var(--navy); }
+.talk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 28px; }
+.talk-grid figure { margin: 0; min-width: 0; }
+.talk-grid video { display: block; width: 100%; height: auto; aspect-ratio: 11/6; border-radius: var(--radius); background: var(--navy); }
+.talk-grid figcaption { font-size: .9rem; color: var(--muted); margin-top: 10px; }
