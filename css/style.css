@@ -342,3 +342,6 @@ form input:focus, form textarea:focus, form select:focus { outline: none; border
 .talk-grid video { display: block; width: 100%; height: auto; aspect-ratio: 11/6; border-radius: var(--radius); background: var(--navy); }
 .talk-grid figcaption { font-size: .9rem; color: var(--muted); margin-top: 10px; }
 .interactions img { aspect-ratio: 11/6; }
+.wide-video { max-width: 860px; margin: 36px auto 0; }
+.wide-video video { display: block; width: 100%; height: auto; aspect-ratio: 53/29; border-radius: var(--radius); background: var(--navy); }
+.wide-video figcaption { font-size: .9rem; color: var(--muted); margin-top: 10px; }
