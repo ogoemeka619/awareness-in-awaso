@@ -61,7 +61,6 @@ function buildFooter() {
           <li>Cyber Security Authority: <a href="tel:292">call <strong>292</strong></a> or <a href="sms:292">text <strong>292</strong></a></li>
           <li>CSA WhatsApp: <a href="https://wa.me/233501603111" target="_blank" rel="noopener"><strong>0501 603 111</strong></a></li>
           <li>Ghana Police emergency: <a href="tel:191"><strong>191</strong></a></li>
-          <li><a href="mailto:${SITE.email}">${SITE.email}</a></li>
         </ul>
       </div>
     </div>
